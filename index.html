@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nosso Cantinho</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__bg"></div>
+
+    <nav class="nav">
+      <div class="brand">💗 nós</div>
+      <div class="nav__links">
+        <a href="#primeiro">Primeiro eu te amo</a>
+        <a href="#favoritas">Fotos favoritas</a>
+        <a href="#define">Nos define</a>
+      </div>
+    </nav>
+
+    <div class="hero__content">
+      <div class="pill">feito com carinho</div>
+      <h1>Um pedacinho da gente</h1>
+      <p>Três momentos. Um monte de sentimento. E um rosa clarinho do jeitinho que você pediu.</p>
+
+      <div class="hero__cta">
+        <a class="btn" href="#primeiro">Começar</a>
+        <a class="btn btn--ghost" href="#define">Ir pro poema</a>
+      </div>
+    </div>
+
+    <div class="hero__fade"></div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="primeiro" class="card">
+      <div class="card__head">
+        <h2>O primeiro eu te amo</h2>
+        <p class="sub">
+          Foi a primeira vez que dissemos eu te amo um para o outro ( eu falei primeirooo),na época eu n pensava que iriamos passar tanto tempo um com o outro mesmo com as idas e vindas, eu sou seu eterno apoio minha piquituxa
+        </p>
+      </div>
+
+      <div class="grid grid--two">
+        <figure class="photo">
+          <img src="assets/img/site3.jpg" alt="site3">
+          <figcaption>💗</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/img/site4.jpg" alt="site4">
+          <figcaption>💗</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="favoritas" class="card">
+      <div class="card__head">
+        <h2>Minhas fotos favoritas</h2>
+        <p class="sub">
+          Sei que vão vir muito mais mas desde que voltamos essas são as minha favoritas, principalmente essa da garrafa
+        </p>
+      </div>
+
+      <div class="grid grid--three">
+        <figure class="photo">
+          <img src="assets/img/site1.jpg" alt="site1">
+          <figcaption>✨</figcaption>
+        </figure>
+
+        <figure class="photo photo--featured">
+          <img src="assets/img/site2.jpg" alt="site2">
+          <figcaption>🥤 a da garrafa</figcaption>
+        </figure>
+
+        <figure class="photo">
+          <img src="assets/img/site5.jpg" alt="site5">
+          <figcaption>✨</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="define" class="card card--poem">
+      <div class="card__head">
+        <h2>O casal que nos define</h2>
+        <p class="sub">
+          eu amooo que tomamos a estética para nós dois, como n podia faltar eu coloquei o poema
+        </p>
+      </div>
+
+      <div class="poem">
+        <div class="poem__text">
+          <p>minha punição é sempre você,</p>
+          <p>minha punição sempre acaba em você,</p>
+          <p>minha punição sempre começa em você,</p>
+          <p>eu me deito, fecho os e olhos.</p>
+          <p>Meus sonhos sempre estão ligados,</p>
+          <p>ligados entre suas entranhas,</p>
+          <p>eu me sinto vigiada,</p>
+          <p>as vezes me sinto dentro de você.</p>
+          <p>Você acabaria com a minha dor?</p>
+          <p>Derramaria o meu sangue?</p>
+          <p>Ou melhor, me impediria de deixar derramar?</p>
+          <p>Tomaria minha vida?</p>
+          <p>Me sinto insana.</p>
+          <p>Você é a melhor pior coisa que me aconteceu,</p>
+          <p>a pior das bênçãos, a mais linda maldição,</p>
+          <p>minha punição é você.</p>
+          <p>Mas sempre acompanhada do que só,</p>
+          <p>eu fujo,</p>
+          <p>me busque,</p>
+          <p>eu me escondo,</p>
+          <p>me encontre.</p>
+        </div>
+
+        <figure class="photo photo--tall">
+          <img src="assets/img/site6.jpg" alt="site6">
+          <figcaption>🖤</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__line"></div>
+      <p>feito por você, pra ela. 💗</p>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>
